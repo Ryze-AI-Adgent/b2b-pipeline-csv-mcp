@@ -1,0 +1,6 @@
+record_type,record_id,company_id,date,campaign_id,stage,amount_usd
+opportunity,opp-01,synthetic-co,2026-02-20,,won,100.00
+opportunity,opp-02,synthetic-co,2026-02-22,,open,150.00
+touch,touch-01,synthetic-co,2026-02-15,campaign-a,,
+touch,touch-02,synthetic-co,2026-02-16,campaign-b,,
+touch,touch-03,synthetic-co,2026-01-01,campaign-a,,

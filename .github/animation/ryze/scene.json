@@ -1,0 +1,49 @@
+{
+  "id": "N06",
+  "title": "B2B pipeline from CRM exports",
+  "prompt": "How much pipeline came after an ad touch?",
+  "left_title": "Manual CRM review",
+  "right_title": "Local MCP client",
+  "left_steps": [
+    "Open the CRM and campaign-touch CSV",
+    "Filter touches to the 30-day window",
+    "Deduplicate opportunities across campaigns"
+  ],
+  "right_steps": [
+    "Select the same pipeline CSV",
+    "Run client.py to call both stdio tools"
+  ],
+  "left_note": "Campaign rows overlap. Deduplicate the total.",
+  "right_note": "Read-only stdio; no live CRM connection.",
+  "right_kind": "verified_local",
+  "result_title": "30-day portfolio summary",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Unique opportunities",
+      "2"
+    ],
+    [
+      "Pipeline",
+      "$250"
+    ],
+    [
+      "Won",
+      "$100"
+    ]
+  ],
+  "evidence": "README.md#quick-start; client.py; examples/pipeline.csv",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "pipeline.csv"
+  ],
+  "left_origin": "CRM touch export",
+  "left_target": "Pipeline spreadsheet",
+  "left_button": "Deduplicate deals",
+  "right_actor": "Local stdio MCP",
+  "right_state": "Pipeline CSV selected",
+  "right_button": "Run tools",
+  "right_progress": "Reading and deduplicating deals",
+  "right_done": "2 deals / USD 250"
+}

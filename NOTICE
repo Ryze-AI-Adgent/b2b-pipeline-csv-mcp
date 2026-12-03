@@ -1,0 +1,16 @@
+B2B Pipeline CSV MCP
+Copyright (c) 2026 guyfinland60-cpu
+
+Original Python implementation and synthetic data for the Ryze GitHub
+portfolio. Distributed under MIT. This server implements a subset of the
+documented MCP stdio protocol for its two local tools. No SDK code, vendor
+export, production data or Ryze hosted service is bundled.
+
+Official protocol references checked on 2026-12-02:
+https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle
+https://modelcontextprotocol.io/specification/2025-11-25/basic/transports
+https://modelcontextprotocol.io/specification/2025-11-25/server/tools
+https://modelcontextprotocol.io/specification/2026-07-28/basic
+https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio
+https://modelcontextprotocol.io/specification/2026-07-28/server/discover
+https://modelcontextprotocol.io/specification/2026-07-28/server/tools

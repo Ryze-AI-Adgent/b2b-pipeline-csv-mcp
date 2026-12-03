@@ -1,0 +1,27 @@
+{
+  "title": "Read a local CRM pipeline via MCP",
+  "mode": "Local stdio / bundled terminal client and synthetic CSV",
+  "command": "python -B client.py --csv examples/pipeline.csv",
+  "result": [
+    [
+      "text",
+      "Protocol 2026-07-28 / server/discover"
+    ],
+    [
+      "green",
+      "2 unique opportunities / USD 250 pipeline"
+    ],
+    [
+      "text",
+      "USD 100 closed won"
+    ],
+    [
+      "amber",
+      "Campaign rows overlap. Use portfolio totals."
+    ]
+  ],
+  "exit_code": 0,
+  "footer": "Selected fields from the actual output of the synthetic fixture.",
+  "alt": "The local MCP client returns two opportunities, USD 250 pipeline and USD 100 won.",
+  "capture_source_commit": "d7e3e9f8c1a4d09862886cc26683f87c7aa4b788"
+}
